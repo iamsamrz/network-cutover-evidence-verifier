@@ -1,0 +1,6 @@
+{
+  "checks": {
+    "Site A uplink": "pass",
+    "Site B routing neighbor": "fail"
+  }
+}

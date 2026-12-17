@@ -1,0 +1,8 @@
+{
+  "decision": "proceed",
+  "evaluated_at": "2026-12-20T03:35:00+00:00",
+  "rollback_deadline": "2026-12-20T03:35:00+00:00",
+  "reasons": [
+    "Site B routing neighbor: fail"
+  ]
+}
